@@ -1,8 +1,8 @@
 {
-  "started_at": "2026-12-03T01:23:11.926919+00:00",
-  "duration_sec": 9.53,
-  "feeds_ok": 18,
-  "feeds_failed": 4,
+  "started_at": "2026-12-04T03:46:26.895195+00:00",
+  "duration_sec": 12.6,
+  "feeds_ok": 19,
+  "feeds_failed": 3,
   "feeds": [
     {
       "name": "CNBC",
@@ -23,10 +23,10 @@
     {
       "name": "MarketWatch",
       "category": "finance_global",
-      "kept": 0,
-      "total": 0,
-      "ok": false,
-      "error": "400 Client Error: Bad Request for url: https://feeds.marketwatch.com/marketwatch/topstories/"
+      "kept": 10,
+      "total": 10,
+      "ok": true,
+      "error": ""
     },
     {
       "name": "Yahoo Finance",
@@ -39,7 +39,7 @@
     {
       "name": "Reuters",
       "category": "finance_global",
-      "kept": 55,
+      "kept": 45,
       "total": 100,
       "ok": true,
       "error": ""
@@ -64,17 +64,17 @@
       "name": "Moneycontrol",
       "category": "finance_india",
       "kept": 0,
-      "total": 0,
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://www.moneycontrol.com/rss/business.xml"
+      "total": 15,
+      "ok": true,
+      "error": ""
     },
     {
       "name": "Business Standard",
       "category": "finance_india",
-      "kept": 32,
-      "total": 35,
-      "ok": true,
-      "error": ""
+      "kept": 0,
+      "total": 0,
+      "ok": false,
+      "error": "403 Client Error: Forbidden for url: https://www.business-standard.com/rss/markets-106.rss"
     },
     {
       "name": "India Markets",
@@ -95,7 +95,7 @@
     {
       "name": "Ars Technica",
       "category": "tech",
-      "kept": 10,
+      "kept": 15,
       "total": 20,
       "ok": true,
       "error": ""
@@ -111,7 +111,7 @@
     {
       "name": "Engadget",
       "category": "tech",
-      "kept": 20,
+      "kept": 14,
       "total": 20,
       "ok": true,
       "error": ""
@@ -119,8 +119,8 @@
     {
       "name": "Hacker News",
       "category": "tech",
-      "kept": 16,
-      "total": 18,
+      "kept": 19,
+      "total": 20,
       "ok": true,
       "error": ""
     },
@@ -135,7 +135,7 @@
     {
       "name": "MIT Tech Review",
       "category": "ai",
-      "kept": 0,
+      "kept": 2,
       "total": 10,
       "ok": true,
       "error": ""
@@ -143,7 +143,7 @@
     {
       "name": "The Verge AI",
       "category": "ai",
-      "kept": 5,
+      "kept": 10,
       "total": 10,
       "ok": true,
       "error": ""
@@ -167,7 +167,7 @@
     {
       "name": "InfoQ",
       "category": "patterns",
-      "kept": 8,
+      "kept": 4,
       "total": 15,
       "ok": true,
       "error": ""
@@ -191,9 +191,9 @@
   "ai_enabled": true,
   "ai_summarized": 0,
   "ai_note": "error: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
-  "messages_built": 2,
+  "messages_built": 3,
   "delivered_per_chat": {
-    "5073493944": 2
+    "5073493944": 3
   },
   "failures": 0
 }
