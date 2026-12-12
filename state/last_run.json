@@ -1,13 +1,13 @@
 {
-  "started_at": "2026-12-11T18:54:11.636578+00:00",
-  "duration_sec": 11.44,
-  "feeds_ok": 19,
-  "feeds_failed": 3,
+  "started_at": "2026-12-12T17:34:56.887010+00:00",
+  "duration_sec": 7.57,
+  "feeds_ok": 20,
+  "feeds_failed": 2,
   "feeds": [
     {
       "name": "CNBC",
       "category": "finance_global",
-      "kept": 30,
+      "kept": 27,
       "total": 30,
       "ok": true,
       "error": ""
@@ -15,8 +15,8 @@
     {
       "name": "Financial Times",
       "category": "finance_global",
-      "kept": 13,
-      "total": 13,
+      "kept": 8,
+      "total": 8,
       "ok": true,
       "error": ""
     },
@@ -39,7 +39,7 @@
     {
       "name": "Reuters",
       "category": "finance_global",
-      "kept": 53,
+      "kept": 33,
       "total": 100,
       "ok": true,
       "error": ""
@@ -47,7 +47,7 @@
     {
       "name": "Economic Times",
       "category": "finance_india",
-      "kept": 33,
+      "kept": 15,
       "total": 50,
       "ok": true,
       "error": ""
@@ -55,7 +55,7 @@
     {
       "name": "LiveMint",
       "category": "finance_india",
-      "kept": 35,
+      "kept": 25,
       "total": 35,
       "ok": true,
       "error": ""
@@ -64,14 +64,14 @@
       "name": "Moneycontrol",
       "category": "finance_india",
       "kept": 0,
-      "total": 0,
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://www.moneycontrol.com/rss/business.xml"
+      "total": 15,
+      "ok": true,
+      "error": ""
     },
     {
       "name": "Business Standard",
       "category": "finance_india",
-      "kept": 34,
+      "kept": 1,
       "total": 35,
       "ok": true,
       "error": ""
@@ -79,15 +79,15 @@
     {
       "name": "India Markets",
       "category": "finance_india",
-      "kept": 100,
-      "total": 100,
+      "kept": 75,
+      "total": 75,
       "ok": true,
       "error": ""
     },
     {
       "name": "TechCrunch",
       "category": "tech",
-      "kept": 19,
+      "kept": 10,
       "total": 20,
       "ok": true,
       "error": ""
@@ -95,7 +95,7 @@
     {
       "name": "Ars Technica",
       "category": "tech",
-      "kept": 12,
+      "kept": 14,
       "total": 20,
       "ok": true,
       "error": ""
@@ -119,8 +119,8 @@
     {
       "name": "Hacker News",
       "category": "tech",
-      "kept": 15,
-      "total": 17,
+      "kept": 12,
+      "total": 16,
       "ok": true,
       "error": ""
     },
@@ -143,7 +143,7 @@
     {
       "name": "The Verge AI",
       "category": "ai",
-      "kept": 8,
+      "kept": 4,
       "total": 10,
       "ok": true,
       "error": ""
@@ -167,7 +167,7 @@
     {
       "name": "InfoQ",
       "category": "patterns",
-      "kept": 7,
+      "kept": 5,
       "total": 15,
       "ok": true,
       "error": ""
