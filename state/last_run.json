@@ -1,13 +1,13 @@
 {
-  "started_at": "2026-12-14T18:16:42.380000+00:00",
-  "duration_sec": 34.05,
+  "started_at": "2026-12-15T22:26:37.599006+00:00",
+  "duration_sec": 9.46,
   "feeds_ok": 19,
   "feeds_failed": 3,
   "feeds": [
     {
       "name": "CNBC",
       "category": "finance_global",
-      "kept": 24,
+      "kept": 30,
       "total": 30,
       "ok": true,
       "error": ""
@@ -15,8 +15,8 @@
     {
       "name": "Financial Times",
       "category": "finance_global",
-      "kept": 11,
-      "total": 11,
+      "kept": 9,
+      "total": 9,
       "ok": true,
       "error": ""
     },
@@ -39,15 +39,15 @@
     {
       "name": "Reuters",
       "category": "finance_global",
-      "kept": 0,
-      "total": 0,
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:reuters.com+business+OR+markets&hl=en-US&gl=US&ceid=US:en"
+      "kept": 61,
+      "total": 100,
+      "ok": true,
+      "error": ""
     },
     {
       "name": "Economic Times",
       "category": "finance_india",
-      "kept": 29,
+      "kept": 32,
       "total": 50,
       "ok": true,
       "error": ""
@@ -65,13 +65,13 @@
       "category": "finance_india",
       "kept": 0,
       "total": 0,
-      "ok": true,
-      "error": ""
+      "ok": false,
+      "error": "403 Client Error: Forbidden for url: https://www.moneycontrol.com/rss/business.xml"
     },
     {
       "name": "Business Standard",
       "category": "finance_india",
-      "kept": 32,
+      "kept": 35,
       "total": 35,
       "ok": true,
       "error": ""
@@ -87,7 +87,7 @@
     {
       "name": "TechCrunch",
       "category": "tech",
-      "kept": 11,
+      "kept": 20,
       "total": 20,
       "ok": true,
       "error": ""
@@ -95,7 +95,7 @@
     {
       "name": "Ars Technica",
       "category": "tech",
-      "kept": 7,
+      "kept": 13,
       "total": 20,
       "ok": true,
       "error": ""
@@ -119,8 +119,8 @@
     {
       "name": "Hacker News",
       "category": "tech",
-      "kept": 7,
-      "total": 7,
+      "kept": 10,
+      "total": 12,
       "ok": true,
       "error": ""
     },
@@ -143,7 +143,7 @@
     {
       "name": "The Verge AI",
       "category": "ai",
-      "kept": 4,
+      "kept": 10,
       "total": 10,
       "ok": true,
       "error": ""
@@ -159,7 +159,7 @@
     {
       "name": "Martin Fowler",
       "category": "patterns",
-      "kept": 0,
+      "kept": 1,
       "total": 30,
       "ok": true,
       "error": ""
@@ -167,7 +167,7 @@
     {
       "name": "InfoQ",
       "category": "patterns",
-      "kept": 9,
+      "kept": 4,
       "total": 15,
       "ok": true,
       "error": ""
@@ -191,9 +191,9 @@
   "ai_enabled": true,
   "ai_summarized": 0,
   "ai_note": "error: 404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions",
-  "messages_built": 3,
+  "messages_built": 2,
   "delivered_per_chat": {
-    "5073493944": 3
+    "5073493944": 2
   },
   "failures": 0
 }
