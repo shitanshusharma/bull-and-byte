@@ -1,13 +1,13 @@
 {
-  "started_at": "2026-12-29T10:17:37.537499+00:00",
-  "duration_sec": 10.87,
-  "feeds_ok": 20,
-  "feeds_failed": 2,
+  "started_at": "2026-12-30T10:08:50.310852+00:00",
+  "duration_sec": 36.34,
+  "feeds_ok": 19,
+  "feeds_failed": 3,
   "feeds": [
     {
       "name": "CNBC",
       "category": "finance_global",
-      "kept": 19,
+      "kept": 23,
       "total": 30,
       "ok": true,
       "error": ""
@@ -39,7 +39,7 @@
     {
       "name": "Reuters",
       "category": "finance_global",
-      "kept": 53,
+      "kept": 49,
       "total": 100,
       "ok": true,
       "error": ""
@@ -47,7 +47,7 @@
     {
       "name": "Economic Times",
       "category": "finance_india",
-      "kept": 29,
+      "kept": 31,
       "total": 50,
       "ok": true,
       "error": ""
@@ -71,7 +71,7 @@
     {
       "name": "Business Standard",
       "category": "finance_india",
-      "kept": 29,
+      "kept": 35,
       "total": 35,
       "ok": true,
       "error": ""
@@ -95,7 +95,7 @@
     {
       "name": "Ars Technica",
       "category": "tech",
-      "kept": 7,
+      "kept": 4,
       "total": 20,
       "ok": true,
       "error": ""
@@ -103,7 +103,7 @@
     {
       "name": "The Verge",
       "category": "tech",
-      "kept": 8,
+      "kept": 10,
       "total": 10,
       "ok": true,
       "error": ""
@@ -119,8 +119,8 @@
     {
       "name": "Hacker News",
       "category": "tech",
-      "kept": 13,
-      "total": 15,
+      "kept": 19,
+      "total": 20,
       "ok": true,
       "error": ""
     },
@@ -143,7 +143,7 @@
     {
       "name": "The Verge AI",
       "category": "ai",
-      "kept": 4,
+      "kept": 5,
       "total": 10,
       "ok": true,
       "error": ""
@@ -160,14 +160,14 @@
       "name": "Martin Fowler",
       "category": "patterns",
       "kept": 0,
-      "total": 30,
-      "ok": true,
-      "error": ""
+      "total": 0,
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='martinfowler.com', port=443): Max retries exceeded with url: /feed.atom (Caused by ConnectTimeoutError(<HTTPSConnection(host='martinfowler.com', port=443) at 0x7fcabeb7e590>,"
     },
     {
       "name": "InfoQ",
       "category": "patterns",
-      "kept": 7,
+      "kept": 4,
       "total": 15,
       "ok": true,
       "error": ""
